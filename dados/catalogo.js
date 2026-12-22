@@ -1,0 +1,9 @@
+const LOJA={nome:"Fio & Afeto",shopeeUrl:"",mercadoLivreUrl:""};
+const PRODUTOS=[
+{codigo:"FA-001",nome:"Bolsa Aurora",categoria:"Bolsas",preco:89.9,imagem:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80",descricao:"Bolsa em crochê, delicada e versátil.",shopeeUrl:"",mercadoLivreUrl:""},
+{codigo:"FA-002",nome:"Amigurumi Coelhinho",categoria:"Amigurumis",preco:59.9,imagem:"https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=700&q=80",descricao:"Um companheiro macio, cheio de personalidade.",shopeeUrl:"",mercadoLivreUrl:""},
+{codigo:"FA-003",nome:"Sousplat Natural",categoria:"Decoração",preco:34.9,imagem:"https://images.unsplash.com/photo-1603199506016-b9a594b593c0?auto=format&fit=crop&w=700&q=80",descricao:"Um detalhe artesanal para a mesa.",shopeeUrl:"",mercadoLivreUrl:""},
+{codigo:"FA-004",nome:"Carteira Flor",categoria:"Acessórios",preco:39.9,imagem:"https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&fit=crop&w=700&q=80",descricao:"Pequena, charmosa e ótima para o dia a dia.",shopeeUrl:"",mercadoLivreUrl:""},
+{codigo:"FA-005",nome:"Porta-copos Duo",categoria:"Decoração",preco:24.9,imagem:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80",descricao:"Conjunto com dois porta-copos feitos à mão.",shopeeUrl:"",mercadoLivreUrl:""},
+{codigo:"FA-006",nome:"Amigurumi Ursinho",categoria:"Amigurumis",preco:64.9,imagem:"https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=700&q=80",descricao:"Um presente delicado, feito com cuidado.",shopeeUrl:"",mercadoLivreUrl:""}
+];
