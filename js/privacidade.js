@@ -1,1 +1,0 @@
-const botao=document.querySelector("#alterar-consentimento");if(botao)botao.addEventListener("click",()=>{localStorage.removeItem("fio_afeto_imagens_externas");window.location.href="index.html"});
